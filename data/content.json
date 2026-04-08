@@ -1,0 +1,378 @@
+{
+  "navbar": {
+    "logo": "Mangalam HDPE Pipes",
+    "tagline": "Industrial-grade HDPE pipe systems",
+    "links": [
+      {
+        "label": "About Us",
+        "href": "#",
+        "hasCaret": false
+      },
+      {
+        "label": "Products",
+        "href": "#",
+        "hasCaret": true
+      }
+    ],
+    "cta": "Contact Us"
+  },
+  "hero": {
+    "breadcrumb": [
+      "Products",
+      "Two For One Twister"
+    ],
+    "badges": [
+      "BIS Certified",
+      "ISO Certified",
+      "CE Certified"
+    ],
+    "title": "Premium HDPE Pipes & Coils for Modern Infrastructure",
+    "description": "High-integrity HDPE pipe systems designed for textile, utility, water, and process networks where reliability, clean joins, and long service life are non-negotiable.",
+    "features": [
+      "Leak-proof fusion joints",
+      "Chemical resistance",
+      "50+ year service life",
+      "Flexible installation",
+      "Low maintenance operation"
+    ],
+    "price": {
+      "label": "Price Range",
+      "value": "₹4,80,000 - ₹7,90,000",
+      "meta": [
+        "Shipping: 6-12 days",
+        "Returns: If returned within 7 days",
+        "Certifications: ISO Certified, BIS Certified"
+      ]
+    },
+    "buttons": [
+      {
+        "label": "Get Custom Quote",
+        "type": "primary"
+      },
+      {
+        "label": "View Technical Specs",
+        "type": "secondary"
+      }
+    ],
+    "images": [
+      {
+        "label": "Main product view",
+        "src": "assets/images/main.jpg"
+      },
+      {
+        "label": "Engineer review",
+        "src": "assets/images/engineer.jpg"
+      },
+      {
+        "label": "Laboratory inspection",
+        "src": "assets/images/lab.jpg"
+      }
+    ],
+    "trusted_copy": "Trusted by hundreds of companies globally"
+  },
+  "logos": [
+    "Euroflex",
+    "Hydromax",
+    "Texflow",
+    "UrbanGrid",
+    "AquaSpan"
+  ],
+  "specifications": {
+    "title": "Technical Specifications at a Glance",
+    "description": "Comprehensive performance data demonstrating our commitment to quality and engineering excellence.",
+    "cta": "Download Full Technical Datasheet",
+    "items": [
+      {
+        "label": "Pipe Diameter Range",
+        "value": "20mm to 1600mm (3/4\" to 63\")"
+      },
+      {
+        "label": "Pressure Ratings",
+        "value": "PN 2.5, PN 4, PN 6, PN 8, PN 10, PN 12.5, PN 16"
+      },
+      {
+        "label": "Standard Dimension Ratio",
+        "value": "SDR 33, SDR 26, SDR 21, SDR 17, SDR 13.6, SDR 11"
+      },
+      {
+        "label": "Operating Temperature",
+        "value": "-40C to +80C (-40F to +176F)"
+      },
+      {
+        "label": "Service Life",
+        "value": "50+ Years (at 20 degrees C, PN 10)"
+      },
+      {
+        "label": "Material Density",
+        "value": "0.95 - 0.96 g/cm3"
+      },
+      {
+        "label": "Certification Standards",
+        "value": "IS 5984, ISO 4427, ASTM D3035"
+      },
+      {
+        "label": "Joint Type",
+        "value": "Butt Fusion, Electrofusion, Mechanical"
+      },
+      {
+        "label": "Coil Lengths",
+        "value": "Up to 500m (smaller diameters)"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "India"
+      }
+    ]
+  },
+  "features": {
+    "title": "Built to Last. Engineered to Perform.",
+    "description": "From bulk bags to technical threads, Mangalam delivers precision solutions for every stage of your packaging process.",
+    "items": [
+      {
+        "title": "Superior Chemical Resistance",
+        "description": "HDPE pipes resist a wide range of chemicals, acids, and alkalis, helping preserve water quality and long-term line integrity."
+      },
+      {
+        "title": "Exceptional Flexibility & Durability",
+        "description": "The system handles bends, vibration, and shifting site conditions without sacrificing structural reliability."
+      },
+      {
+        "title": "Leak-Proof Fusion Welding",
+        "description": "Fusion-ready joints create continuous, leak-resistant connections that reduce maintenance risk in critical infrastructure."
+      },
+      {
+        "title": "Cost-Effective Long-Term Solution",
+        "description": "Low maintenance requirements and long service life make HDPE a more economical choice over the full lifecycle."
+      },
+      {
+        "title": "Environmentally Sustainable",
+        "description": "The product supports efficient transport, reduced leakage losses, and a more durable network with fewer replacements."
+      },
+      {
+        "title": "Certified Quality Assurance",
+        "description": "Every production batch is aligned to recognized standards so teams can specify with confidence."
+      }
+    ],
+    "cta": "Request a Quote"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "What are HDPE pipes used for?",
+        "answer": "HDPE pipes are widely used in water supply, irrigation, drainage, and industrial applications."
+      },
+      {
+        "question": "Are HDPE pipes durable?",
+        "answer": "Yes, they are highly durable, corrosion-resistant, and have a long service life."
+      },
+      {
+        "question": "Can HDPE pipes handle high pressure?",
+        "answer": "Yes, depending on the rating, they can handle varying pressure levels."
+      },
+      {
+        "question": "Are they suitable for underground use?",
+        "answer": "Yes, HDPE pipes are ideal for underground installations due to flexibility and strength."
+      }
+    ],
+    "cta": {
+      "text": "Want us to mail the entire catalogue?",
+      "button": "Download Catalogue"
+    }
+  },
+  "applications": {
+    "title": "Versatile Applications Across Industries",
+    "items": [
+      {
+        "title": "Construction",
+        "description": "Used in modern infrastructure and drainage systems",
+        "image": {
+          "label": "Construction application",
+          "src": "assets/images/main.jpg"
+        }
+      },
+      {
+        "title": "Agriculture",
+        "description": "Efficient irrigation and water distribution",
+        "image": {
+          "label": "Engineer inspection",
+          "src": "assets/images/engineer.jpg"
+        }
+      },
+      {
+        "title": "Industrial",
+        "description": "Reliable piping for industrial applications",
+        "image": {
+          "label": "Lab testing",
+          "src": "assets/images/lab.jpg"
+        }
+      },
+      {
+        "title": "Municipal",
+        "description": "Urban water supply and sewage systems",
+        "image": {
+          "label": "Municipal infrastructure",
+          "src": "assets/images/main.jpg"
+        }
+      }
+    ]
+  },
+  "process": {
+    "title": "Advanced HDPE Pipe Manufacturing Process",
+    "tabs": [
+      {
+        "label": "Raw Materials",
+        "content": "High-quality polyethylene is selected and prepared for processing.",
+        "image": {
+          "label": "Raw materials",
+          "src": "assets/images/main.jpg"
+        }
+      },
+      {
+        "label": "Extrusion",
+        "content": "Material is melted and shaped into pipe form using advanced machinery.",
+        "image": {
+          "label": "Extrusion process",
+          "src": "assets/images/engineer.jpg"
+        }
+      },
+      {
+        "label": "Cooling",
+        "content": "Pipes are cooled gradually to maintain structural integrity.",
+        "image": {
+          "label": "Cooling and quality lab",
+          "src": "assets/images/lab.jpg"
+        }
+      },
+      {
+        "label": "Quality Check",
+        "content": "Each pipe undergoes rigorous quality inspection.",
+        "image": {
+          "label": "Quality inspection",
+          "src": "assets/images/engineer.jpg"
+        }
+      }
+    ],
+    "highlight": {
+      "title": "High-Grade Raw Material Selection",
+      "description": "We ensure only premium raw materials are used for maximum durability and performance.",
+      "image": {
+        "label": "Manufacturing highlight",
+        "src": "assets/images/main.jpg"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Trusted Performance. Proven Results.",
+    "items": [
+      {
+        "name": "Amit Sharma",
+        "review": "Excellent product quality and reliable performance across projects."
+      },
+      {
+        "name": "Rohit Verma",
+        "review": "Highly durable and easy to install. Great support team."
+      },
+      {
+        "name": "Priya Mehta",
+        "review": "Consistent quality and timely delivery. Highly recommended."
+      }
+    ]
+  },
+  "portfolio": {
+    "title": "Complete Piping Solutions Portfolio",
+    "items": [
+      {
+        "title": "HDPE Fittings & Accessories",
+        "image": {
+          "label": "HDPE fittings and accessories",
+          "src": "assets/images/main.jpg"
+        },
+        "cta": "Learn More"
+      },
+      {
+        "title": "Professional Installation Services",
+        "image": {
+          "label": "Professional installation services",
+          "src": "assets/images/engineer.jpg"
+        },
+        "cta": "Learn More"
+      },
+      {
+        "title": "PE-RT Heating Pipes",
+        "image": {
+          "label": "PE-RT heating pipes lab view",
+          "src": "assets/images/lab.jpg"
+        },
+        "cta": "Learn More"
+      }
+    ],
+    "bottom_cta": {
+      "text": "Need help choosing the right solution?",
+      "button": "Talk to Expert"
+    }
+  },
+  "resources": {
+    "title": "Resources & Downloads",
+    "items": [
+      {
+        "title": "Product Brochure",
+        "type": "PDF",
+        "link": "#"
+      },
+      {
+        "title": "Installation Guide",
+        "type": "PDF",
+        "link": "#"
+      },
+      {
+        "title": "Technical Datasheet",
+        "type": "PDF",
+        "link": "#"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Transform Your Textile Manufacturing?",
+    "description": "Get a personalized consultation and quote for machinery solutions tailored to your specific production requirements.",
+    "support": "For immediate assistance, feel free to give us a direct call at +91-XXX-XXX-XXXX. You can also send us a quick email at info@meerainf.com",
+    "form": {
+      "title": "Contact Us Today",
+      "fields": [
+        "Full Name",
+        "Company Name",
+        "Email Address",
+        "Phone"
+      ],
+      "phone_code": "+91",
+      "phone_placeholder": "7003026616",
+      "button": "Request Custom Quote"
+    }
+  },
+  "footer": {
+    "company": "Mangalam HDPE Pipes",
+    "description": "Performance-oriented HDPE pipe systems for industrial, infrastructure, and utility applications.",
+    "links": {
+      "products": [
+        "HDPE Pipes",
+        "Fittings",
+        "Accessories"
+      ],
+      "company": [
+        "About Us",
+        "Careers",
+        "Contact"
+      ],
+      "support": [
+        "Help Center",
+        "Privacy Policy",
+        "Terms"
+      ]
+    },
+    "contact": {
+      "email": "info@mangalamhdpe.com",
+      "phone": "+91-9876543210",
+      "address": "Ahmedabad, Gujarat, India"
+    }
+  }
+}
